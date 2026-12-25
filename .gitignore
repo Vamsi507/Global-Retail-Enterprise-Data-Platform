@@ -1,0 +1,22 @@
+# Credentials and local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.key
+
+# Python runtime
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Notebook checkpoints and local state
+.ipynb_checkpoints/
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
