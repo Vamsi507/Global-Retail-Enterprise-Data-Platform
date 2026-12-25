@@ -1,0 +1,4 @@
+BudgetMonth,Country,CurrencyCode,RevenueTargetLocal,RevenueTargetEUR,ProfitTargetEUR,AllocationShare,BudgetVersion
+2024-01-01T00:00:00,Ireland,EUR,247104,247104,59304.96,0.13,FY26_PLAN_V1
+2024-01-01T00:00:00,United Kingdom,GBP,292430.77,342144,82114.56,0.18,FY26_PLAN_V1
+2024-01-01T00:00:00,United States,USD,454539.13,418176,100362.24,0.22,FY26_PLAN_V1
