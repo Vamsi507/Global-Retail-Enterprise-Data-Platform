@@ -103,6 +103,7 @@ Not every source in the initial enterprise design has been integrated. SharePoin
 | sql/ | Warehouse verification and reconciliation queries |
 | architecture/ | Solution architecture and end-to-end flow |
 | documentation/ | Data model, source inventory and validation evidence |
+| data/ | Small CSV previews of the four synthetic finance workbook sheets |
 
 ## Reproducing the Gold layer
 
