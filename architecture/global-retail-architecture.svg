@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="980" viewBox="0 0 1800 980" role="img" aria-labelledby="title desc">
+<title id="title">Global Retail Enterprise Data Intelligence Platform architecture</title>
+<desc id="desc">SQL Server retail OLTP, finance Excel workbook, and synthetic JSON clickstream feed Microsoft Fabric Lakehouse Bronze, Silver and Gold layers. Gold tables are copied to a Fabric Warehouse, then Power BI semantic model and reports.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fbff"/><stop offset="1" stop-color="#eef4fb"/></linearGradient>
+  <linearGradient id="navy" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#12345a"/><stop offset="1" stop-color="#1b527e"/></linearGradient>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#52738f"/></marker>
+  <style>
+    .h1{font:700 40px Arial,sans-serif;fill:#12345a}.sub{font:20px Arial,sans-serif;fill:#52677b}
+    .head{font:700 23px Arial,sans-serif;fill:#fff}.title{font:700 22px Arial,sans-serif;fill:#173b5b}
+    .body{font:18px Arial,sans-serif;fill:#41586d}.small{font:16px Arial,sans-serif;fill:#597186}
+    .card{fill:#fff;stroke:#d5e0eb;stroke-width:2}.source{fill:#fff;stroke:#bfd2e3;stroke-width:2}
+    .tag{font:700 15px Arial,sans-serif;fill:#1e647d}
+    .line{stroke:#52738f;stroke-width:4;fill:none;marker-end:url(#arrow)}
+    .future{stroke:#9aa8b5;stroke-width:2.5;stroke-dasharray:10 9;fill:none}
+  </style>
+</defs>
+<rect width="1800" height="980" fill="url(#bg)"/>
+<text x="70" y="82" class="h1">GLOBAL RETAIL | ENTERPRISE DATA INTELLIGENCE</text>
+<text x="70" y="122" class="sub">Microsoft Fabric · SQL Server · PySpark · OneLake · Warehouse · Power BI</text>
+<rect x="70" y="165" width="1660" height="68" rx="14" fill="url(#navy)"/>
+<text x="105" y="208" class="head">SOURCE SYSTEMS</text>
+<text x="950" y="208" class="head">MICROSOFT FABRIC WORKSPACE · WS_GlobalRetail_DEV</text>
+<rect x="70" y="270" width="300" height="170" rx="18" class="source"/>
+<text x="100" y="315" class="title">SQL Server OLTP</text>
+<text x="100" y="353" class="body">Customers · Products</text>
+<text x="100" y="384" class="body">Orders · Order Details</text>
+<text x="100" y="415" class="body">Stores · Inventory · Payments</text>
+<rect x="70" y="475" width="300" height="150" rx="18" class="source"/>
+<text x="100" y="520" class="title">Finance workbook</text>
+<text x="100" y="558" class="body">Monthly · Country</text>
+<text x="100" y="589" class="body">Product · Store targets</text>
+<rect x="70" y="660" width="300" height="150" rx="18" class="source"/>
+<text x="100" y="705" class="title">Clickstream JSON</text>
+<text x="100" y="743" class="body">Synthetic web events</text>
+<text x="100" y="774" class="body">Sessions · Events · Funnel</text>
+<rect x="420" y="270" width="235" height="540" rx="18" class="card"/>
+<rect x="420" y="270" width="235" height="65" rx="18" fill="#2878b5"/>
+<text x="455" y="312" class="head">INGESTION</text>
+<text x="450" y="385" class="title">Copy pipelines</text>
+<text x="450" y="420" class="body">SQL Server to</text><text x="450" y="449" class="body">Lakehouse</text>
+<line x1="450" y1="485" x2="620" y2="485" stroke="#d8e3ed" stroke-width="2"/>
+<text x="450" y="535" class="title">File landing</text>
+<text x="450" y="570" class="body">Finance workbook</text>
+<text x="450" y="600" class="body">Clickstream JSON</text>
+<rect x="700" y="270" width="570" height="540" rx="18" class="card"/>
+<rect x="700" y="270" width="570" height="65" rx="18" fill="#12345a"/>
+<text x="735" y="312" class="head">ONELAKE · FABRIC LAKEHOUSE · LH_GlobalRetail_DEV</text>
+<rect x="740" y="375" width="490" height="105" rx="14" fill="#eaf3fb" stroke="#b6cee2" stroke-width="2"/>
+<rect x="740" y="375" width="12" height="105" rx="6" fill="#2878b5"/>
+<text x="785" y="415" class="title">BRONZE</text><text x="785" y="449" class="body">Raw source-aligned landing data</text>
+<path d="M985 485 L985 520" class="line"/>
+<rect x="740" y="530" width="490" height="105" rx="14" fill="#eaf7f5" stroke="#b8ddd8" stroke-width="2"/>
+<rect x="740" y="530" width="12" height="105" rx="6" fill="#00a6a6"/>
+<text x="785" y="570" class="title">SILVER</text><text x="785" y="604" class="body">Cleaned, typed and standardised Delta tables</text>
+<path d="M985 640 L985 675" class="line"/>
+<rect x="740" y="685" width="490" height="95" rx="14" fill="#eef2fb" stroke="#c7d2ef" stroke-width="2"/>
+<rect x="740" y="685" width="12" height="95" rx="6" fill="#6554c0"/>
+<text x="785" y="725" class="title">GOLD</text><text x="785" y="759" class="body">Dimensions · Facts · Budget · Clickstream</text>
+<rect x="1320" y="270" width="380" height="540" rx="18" class="card"/>
+<rect x="1320" y="270" width="380" height="65" rx="18" fill="#28785c"/>
+<text x="1355" y="312" class="head">ANALYTICS SERVING</text>
+<rect x="1355" y="385" width="310" height="125" rx="14" fill="#eef7f1" stroke="#c6dfd0" stroke-width="2"/>
+<text x="1385" y="430" class="title">Fabric Warehouse</text>
+<text x="1385" y="467" class="body">WH_GlobalRetail_DEV</text>
+<path d="M1510 515 L1510 550" class="line"/>
+<rect x="1355" y="560" width="310" height="95" rx="14" fill="#eef4fb" stroke="#cbd9e7" stroke-width="2"/>
+<text x="1385" y="600" class="title">Semantic model</text>
+<text x="1385" y="630" class="small">Relationships &amp; DAX</text>
+<path d="M1510 660 L1510 695" class="line"/>
+<rect x="1355" y="705" width="310" height="70" rx="14" fill="#fff5e9" stroke="#eed5b3" stroke-width="2"/>
+<text x="1385" y="750" class="title">Power BI reports</text>
+<path d="M370 355 L405 355 L405 450 L420 450" class="line"/>
+<path d="M370 550 L395 550 L395 600 L420 600" class="line"/>
+<path d="M370 735 L395 735 L395 690 L420 690" class="line"/>
+<path d="M655 540 L680 540 L680 430 L700 430" class="line"/>
+<path d="M1270 735 L1295 735 L1295 450 L1320 450" class="line"/>
+<text x="70" y="895" class="small">Implemented core path shown. SharePoint, REST API, Blob Storage and external public dataset connectors are not yet integrated in this build.</text>
+<text x="70" y="925" class="small">All operational, finance planning and clickstream records used in the portfolio environment are synthetic.</text>
+</svg>
