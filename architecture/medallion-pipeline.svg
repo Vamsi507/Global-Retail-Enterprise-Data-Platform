@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600" role="img" aria-labelledby="title desc">
+<title id="title">Global Retail medallion architecture</title>
+<desc id="desc">Bronze raw landing, Silver cleaned standardised tables and Gold business ready dimensions and facts in the Fabric Lakehouse.</desc>
+<defs>
+ <marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#58748c"/></marker>
+ <style>
+ .head{font:700 34px Arial,sans-serif;fill:#12345a}.sub{font:20px Arial,sans-serif;fill:#52677b}
+ .label{font:700 30px Arial,sans-serif;fill:#fff}.body{font:20px Arial,sans-serif;fill:#fff}
+ .small{font:17px Arial,sans-serif;fill:#65788a}.arrow{stroke:#58748c;stroke-width:5;fill:none;marker-end:url(#arr)}
+ </style>
+</defs>
+<rect width="1600" height="600" fill="#f6f9fc"/>
+<text x="70" y="80" class="head">MEDALLION DATA FLOW</text>
+<text x="70" y="118" class="sub">Separation of raw ingestion, standardisation and business-ready modelling</text>
+<rect x="70" y="190" width="420" height="300" rx="24" fill="#2878b5"/>
+<text x="110" y="255" class="label">BRONZE</text>
+<text x="110" y="315" class="body">Raw / source-aligned data</text>
+<text x="110" y="360" class="body">• SQL Server landing tables</text>
+<text x="110" y="400" class="body">• Finance file landing</text>
+<text x="110" y="440" class="body">• Clickstream JSON</text>
+<path d="M500 340 L560 340" class="arrow"/>
+<rect x="570" y="190" width="420" height="300" rx="24" fill="#008f8f"/>
+<text x="610" y="255" class="label">SILVER</text>
+<text x="610" y="315" class="body">Cleansed / conformed data</text>
+<text x="610" y="360" class="body">• Standardised types</text>
+<text x="610" y="400" class="body">• Consistent naming</text>
+<text x="610" y="440" class="body">• Processing metadata</text>
+<path d="M1000 340 L1060 340" class="arrow"/>
+<rect x="1070" y="190" width="460" height="300" rx="24" fill="#6554c0"/>
+<text x="1110" y="255" class="label">GOLD</text>
+<text x="1110" y="315" class="body">Business-ready analytics</text>
+<text x="1110" y="360" class="body">• Dimensions and facts</text>
+<text x="1110" y="400" class="body">• Budget and clickstream aggregates</text>
+<text x="1110" y="440" class="body">• Warehouse serving tables</text>
+<text x="70" y="545" class="small">Project build: Microsoft Fabric Lakehouse · OneLake · Delta tables · PySpark notebooks</text>
+</svg>
